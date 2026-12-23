@@ -1,5 +1,7 @@
 # Fabric Commander · macOS Downloads
 
+[![Fabric Commander MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander/badges/score.svg)](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander)
+
 Official public, **binary-only** Meilleur Commander Client releases for macOS. Choose the package matching your CPU. **Current release: 2.2.4** (Apple Silicon and Intel).
 
 | Your Mac | Current version | Download |
