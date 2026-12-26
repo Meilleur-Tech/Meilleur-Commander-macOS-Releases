@@ -5,17 +5,17 @@
   "release": {
     "arch": "arm64",
     "artifact_source": {
-      "client_build": "sha256:4514289287888973adbbb18aebdd356b623ec803ea4e8c8ccda642a50dd7af16",
-      "client_version": "2.2.15",
+      "client_build": "sha256:65dbf5c453e28f66bf759b6e1046a958426ee51cc41a2bdaf29190398401b539",
+      "client_version": "2.3.0",
       "schema": "meilleur-client-release-artifact-source/v1",
-      "sha256": "962c40a21077492243234dd2d78921f96be7e8e75a6600162bb152d590a148fe",
-      "source_commit": "9028f22234685c7c0f7cb91294eadd1d25641792",
-      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-macOS-Releases/releases/download/macos-client-v2.2.15/Meilleur-Commander-Client-macOS-arm64-2.2.15.zip",
+      "sha256": "027566ba47616fa0cd4b2221c8821f9a22e905dd41b5840006b5f1c5a9b39270",
+      "source_commit": "859c5ded677b9ff6d00e7c7bfd15754e02051522",
+      "url": "https://github.com/Meilleur-Tech/Meilleur-Commander-macOS-Releases/releases/download/macos-client-v2.3.0/Meilleur-Commander-Client-macOS-arm64-2.3.0.zip",
       "version": 1
     },
-    "asset_size_bytes": 16762193,
-    "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-macOS-Releases/releases/download/macos-client-v2.2.15/Meilleur-Commander-Client-macOS-arm64-2.2.15.zip",
-    "client_build": "sha256:4514289287888973adbbb18aebdd356b623ec803ea4e8c8ccda642a50dd7af16",
+    "asset_size_bytes": 17061850,
+    "asset_url": "https://github.com/Meilleur-Tech/Meilleur-Commander-macOS-Releases/releases/download/macos-client-v2.3.0/Meilleur-Commander-Client-macOS-arm64-2.3.0.zip",
+    "client_build": "sha256:65dbf5c453e28f66bf759b6e1046a958426ee51cc41a2bdaf29190398401b539",
     "compatibility": {
       "bridge_protocol": {
         "maximum": 1,
@@ -28,9 +28,9 @@
     },
     "manifest": {
       "arch": "arm64",
-      "artifact": "Meilleur-Commander-Client-macOS-arm64-2.2.15.zip",
-      "client_build": "sha256:4514289287888973adbbb18aebdd356b623ec803ea4e8c8ccda642a50dd7af16",
-      "client_version": "2.2.15",
+      "artifact": "Meilleur-Commander-Client-macOS-arm64-2.3.0.zip",
+      "client_build": "sha256:65dbf5c453e28f66bf759b6e1046a958426ee51cc41a2bdaf29190398401b539",
+      "client_version": "2.3.0",
       "compatibility": {
         "bridge_protocol": {
           "maximum": 1,
@@ -43,22 +43,22 @@
       },
       "os": "macos",
       "schema": "meilleur-client-release/v2",
-      "sha256": "962c40a21077492243234dd2d78921f96be7e8e75a6600162bb152d590a148fe",
+      "sha256": "027566ba47616fa0cd4b2221c8821f9a22e905dd41b5840006b5f1c5a9b39270",
       "signature": {
         "algorithm": "rsa-sha256",
         "key_id": "mc-client-caf94007b07dc90b",
-        "value": "hEzv/bIXEo/gSaSZRJJjUjS9Gg1IVHguQ/csO+infoXaOhLiyONvimB4yZOL6LgZ+AYEDXgW87pKGgfsDtktNkZb5oRz4dakmTlAgj2khUD0T5AE2cNkiY2erqj8z5txMA6MW0UJdUmvNAtB3K6KHdkXtXdwPFSBCgkTds9K0enemoElD2KFr75cf16oBFf1sxUAbmXJvQOlYP2IsERyViLQvp8q/WjiaZcI81l9DW4mIOvIDtS4DnX2wtuGfPtOHk8duGXrro4cXefAq9eGNGegGC+9GcR0twd3x9eIfVVtm1fLViytvd92vw2qrBIil/kocDOtvSh7VjPMC+9erP7d8c4yFSreWnjGXcDZ9gM1BBdx2RJ2DIND1FpZvnd+rywGQLtRUxLGWZmKHqmuo9qs76mHTffJEpHX5Fvpi6p4tm4ooaeyWVMXRYnx9QcU67Qz9j4oF/Mg9kWC5uDiBpMxzMzHGQTvRIG2PFwMzmWTogwQKErUPw8kpIHnLfnh"
+        "value": "a/DbUxPaPGAQ2/FvEmKXO75ChIc2l3w6urNlnb/ny45jPJEFS8YVf2J2gSViMgcOPrS/XBtZ2wiPQRvGfsok2MmPZtkdYfKvbhz/RBB8rLD8hpx2JXtbguZ27bcUINmM1LBKNr/vfR1JI0+17ytdvYzZ2uBbwtVcirNilBWVl9w0H4YlpiQqE71w/pVwSMOJLCE5T3QMZm/njHrpoq8US/TLfLElI1KfF8YYcik5nhcTnQgntmSst7LjQN/VNn7ukudT6YhcvQhdX3wF9szbE4oC9i3P1YhxAl5S/NleNTarh7Rss8eNhhxTAdZgj4/qv7dQjW0DIEED1+ef0xO+Cjb29qw7l1z+MC4zR4DtDTslvoKcEERay2wj9ClCxYcle+rLXYdiiQos5cCGMbB2zCn32vtnbhK9Qix7sU0ZN1+f9yNY6IVaT96Di8I4Hf9jSxsUv2whQg9OI53sBBo27FojCsanbTuXJMtrKoGocWzlauQB1tpjcFZc2HO3Fhch"
       },
-      "source_commit": "9028f22234685c7c0f7cb91294eadd1d25641792",
+      "source_commit": "859c5ded677b9ff6d00e7c7bfd15754e02051522",
       "version": 2
     },
     "manifest_key_id": "mc-client-caf94007b07dc90b",
-    "manifest_sha256": "365accd0c10c8883dcbb7bd93fad4309859fe179e6e506acd1cbd54d6a09a99a",
-    "sha256": "962c40a21077492243234dd2d78921f96be7e8e75a6600162bb152d590a148fe",
-    "source_commit": "9028f22234685c7c0f7cb91294eadd1d25641792",
-    "supersedes": "2.2.14",
-    "tag": "macos-client-v2.2.15",
-    "version": "2.2.15"
+    "manifest_sha256": "660ceb7669d9c466e1b235516af6d406bbdc3bd6ea2decc8a50440337c8d21ce",
+    "sha256": "027566ba47616fa0cd4b2221c8821f9a22e905dd41b5840006b5f1c5a9b39270",
+    "source_commit": "859c5ded677b9ff6d00e7c7bfd15754e02051522",
+    "supersedes": "2.2.15",
+    "tag": "macos-client-v2.3.0",
+    "version": "2.3.0"
   },
   "schema": "meilleur-client-public-release-index/v1",
   "status": "published"
