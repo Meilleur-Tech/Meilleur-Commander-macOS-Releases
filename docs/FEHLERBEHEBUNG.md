@@ -16,6 +16,8 @@ Aufmerksamkeit“, „Wiederherstellen“ wählen. Anmeldung und Freigaben bleib
 
 **Nach „Rollback“ auf 2.2.15 bleibt die App auf „Connecting“.** „App beenden“ wählen und die App wieder öffnen.
 
+**Nach dem Wechsel der Sprache ist die App zu.** Die App wieder öffnen, die neue Sprache ist gespeichert. Die Verbindung läuft weiter.
+
 **Bricht „Update installieren“ in 2.2.15 ab,** kommt der alte Stand zurück. Die neue App über die alte ziehen; sie wartet
 länger auf den Start.
 
@@ -66,3 +68,5 @@ the app again. If “Meilleur Fabric Commander installation needs attention” a
 permissions are kept.
 
 **After “Rollback” to 2.2.15 the app stays on “Connecting”.** Choose “Quit app” and open the app again.
+
+**The app closes after changing the language.** Open it again; the new language is saved. The connection keeps running.
