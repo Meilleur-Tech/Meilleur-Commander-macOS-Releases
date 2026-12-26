@@ -9,6 +9,13 @@ und neu installieren, die Schritte stehen unter [Installation](INSTALLATION.md).
 **Der Mac ist nicht erreichbar.** In der Übersicht „Einschalten“ wählen. Neustart und Update heben ein selbst gesetztes „Aus“
 nicht auf.
 
+**Update oder Rückweg nicht von der KI starten lassen, sondern in der App.** Dabei wird der Hintergrunddienst neu
+gestartet, und ein von der KI gestarteter Befehl läuft in genau diesem Dienst. Ist der Mac danach nicht erreichbar:
+„App beenden“ wählen und die App wieder öffnen. Erscheint „Meilleur Fabric Commander Installation benötigt
+Aufmerksamkeit“, „Wiederherstellen“ wählen. Anmeldung und Freigaben bleiben.
+
+**Nach „Rollback“ auf 2.2.15 bleibt die App auf „Connecting“.** „App beenden“ wählen und die App wieder öffnen.
+
 **Bricht „Update installieren“ in 2.2.15 ab,** kommt der alte Stand zurück. Die neue App über die alte ziehen; sie wartet
 länger auf den Start.
 
@@ -52,3 +59,10 @@ Support: Settings → Support & legal → “Copy diagnostics”. Do not send pa
 
 **`local_access_ai_widening_refused`.** A command started by the AI tried to widen the permission. Change the permission
 yourself in the app.
+
+**Do not let the AI start an update or a rollback; use the app.** Both restart the background service, and a command
+started by the AI runs inside that very service. If the Mac cannot be reached afterwards: choose “Quit app” and open
+the app again. If “Meilleur Fabric Commander installation needs attention” appears, choose “Recover”. Sign-in and
+permissions are kept.
+
+**After “Rollback” to 2.2.15 the app stays on “Connecting”.** Choose “Quit app” and open the app again.
