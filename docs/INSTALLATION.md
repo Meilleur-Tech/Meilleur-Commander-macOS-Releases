@@ -12,10 +12,14 @@ Voraussetzung: Mac mit Apple-Chip, macOS 13 oder neuer. Intel-Macs bleiben bei 2
 
 Mit eigenem Gateway: „Eigenes Gateway verwenden“ wählen und die Kopplung bestätigen.
 
-## Von 2.2.15: darüberziehen
-Zuerst in der Menüleiste „App beenden“, sonst lehnt der Finder das Ersetzen ab („in Verwendung“). Dann die neue App
-über die alte in „Programme“ ziehen und öffnen. Kopplung und Anmeldung bleiben. Kommt die neue Version
-nicht in Gang, holt die App den alten Stand zurück.
+## Von 2.2.15
+**In der App (erster Weg).** In der App „Einstellungen“ öffnen, unter „Update & Wartung“ erst „Auf Update prüfen“, dann
+„Update installieren“. Nach dem Ende kann es rund eine Minute dauern, bis der Mac wieder verbunden ist; so lange nichts tun.
+Anmeldung und Freigaben bleiben. Diesen Weg haben wir mit einem angemeldeten Konto geprüft, mit eigener Gateway-Kopplung nicht.
+
+**Darüberziehen (zweiter Weg).** Zuerst in der Menüleiste „App beenden“, sonst lehnt der Finder das Ersetzen ab („in
+Verwendung“). Dann die neue App über die alte in „Programme“ ziehen und öffnen. Kopplung und Anmeldung bleiben. Kommt die neue
+Version nicht in Gang, holt die App den alten Stand zurück.
 
 ## Von 2.2.14 oder älter: alte Version entfernen, neu installieren
 Nicht über die alte App ziehen, die neue führt dann nichts aus. 2.2.14 findet neue Versionen auch nicht selbst.
@@ -42,7 +46,10 @@ Gelingt das Abmelden nicht, wird trotzdem entfernt, und die App sagt, dass das G
 Zum Schluss „Meilleur Fabric Commander“ noch selbst aus „Programme“ in den Papierkorb legen.
 
 ## Zurück auf eine frühere Version
-Dieselben Schritte: in der App trennen, sie wie oben vollständig entfernen und die frühere Version neu installieren.
+**Auf 2.2.15, nach einem Update in der App:** „Einstellungen“ → „Rollback“. Bleibt die App danach auf „Connecting“, „App beenden“
+wählen und sie wieder öffnen. Anmeldung und Freigaben bleiben.
+
+**Sonst** dieselben Schritte: in der App trennen, sie wie oben vollständig entfernen und die frühere Version neu installieren.
 2.2.14 kennt die Anmeldung mit Konto nicht, sie verbindet sich nur mit einem eigenen Gateway.
 
 ## Umstieg von 2.2.4
@@ -69,8 +76,13 @@ and open it. The app is not notarised by Apple. If macOS blocks the start: Syste
 and choose what the AI may do; without a choice everything stays blocked. With your own gateway choose
 "Use my own gateway" and confirm the pairing.
 
-**From 2.2.15:** first choose "Quit app" in the menu bar, otherwise Finder refuses to replace the app because it is
-in use. Then drag the new app over the old one and open it; pairing and sign-in stay.
+**From 2.2.15, in the app (first way):** open “Settings” and under “Update & maintenance” choose “Check for updates”, then
+“Install update”. After it finishes it can take about a minute until the Mac is connected again; just wait. Sign-in and
+permissions stay. We checked this way with a signed-in account, not with a pairing to your own gateway.
+
+**Or drag the new app over the old one (second way):** first choose “Quit app” in the menu bar, otherwise Finder refuses to
+replace the app because it is in use. Then drag the new app over the old one and open it; pairing and sign-in stay. If the
+new version does not start properly, the app brings the old one back.
 
 **From 2.2.14 or older: remove the old version, then install.** Do not drag the new app over the old one, it then runs nothing.
 1. In the old app choose "Sign out / disconnect device". 2. Choose "Quit app" in the menu bar. 3. Move
@@ -80,7 +92,10 @@ in use. Then drag the new app over the old one and open it; pairing and sign-in 
 2.3.0, sign in or pair again and choose the permission again. The old device stays listed in your gateway; you can
 remove it there. The old version's local history is deleted with the folder.
 
-**Going back:** the same way: disconnect, remove the app completely, install the earlier version. 2.2.14 cannot sign in
+**Going back to 2.2.15 after an update in the app:** “Settings” → “Rollback”. If the app then stays on “Connecting”, choose
+“Quit app” and open it again. Sign-in and permissions stay.
+
+**Going back otherwise:** the same way: disconnect, remove the app completely, install the earlier version. 2.2.14 cannot sign in
 with an account, it only connects to your own gateway.
 
 **Coming from 2.2.4** (the old app was called "Meilleur Commander Client"; the list above is not for it): 1. Choose
