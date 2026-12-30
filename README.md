@@ -1,3 +1,5 @@
+**Version 2.3.1 is being published**, see [docs/RELEASE-NOTES-2.3.1.md](docs/RELEASE-NOTES-2.3.1.md). Until then, 2.3.0 is the current version.
+
 # Fabric Commander · macOS Downloads
 
 [![Fabric Commander MCP connector – tool definition quality and endpoint health on Glama](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander/badges/score.svg)](https://glama.ai/mcp/connectors/live.meilleur/fabric-commander)
